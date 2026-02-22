@@ -1,0 +1,84 @@
+.dmode 
+{
+            background-color: black;
+            color: white;
+        }
+
+        .color
+        {
+            color: red;
+        }
+
+ .flo
+ {
+    float: left;
+    margin: 20px;
+ }
+ .btn
+ {
+    background-color: rgb(74, 11, 168);
+    color: white;
+    margin: 40px;
+ }
+ .outdiv
+ {
+    margin: 20px;
+
+ }
+ .out{
+    color: #0b0eb4;
+    
+ }
+ .insty
+ {
+   width: 150px;
+ }
+#output
+{
+    width: 780px;
+    height: 40px;
+   
+}
+ /* =========================================== */
+ body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+}
+
+input {
+    display: block;
+    margin: 10px 0;
+    padding: 8px;
+    width: 300px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #7ED957;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+}
+
+table {
+    border-collapse: collapse;/*الحدو لازقة ف بعض*/
+    margin-top: 20px;
+    width: 60%;
+}
+
+th, td {
+    border: 1px solid black; /* بتدي بوردر الصفوف */
+    padding: 8px;
+    text-align: center;
+}
+
+a {
+    color: red;
+    cursor: pointer;
+    text-decoration: underline;
+}

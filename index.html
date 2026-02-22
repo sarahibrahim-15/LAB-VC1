@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body id="body">
+    <button onclick="darkmode()">Dark Mode</button>
+    <hr>
+ <!-- ==================================================       -->
+<div class="flo">
+ <label class="color">TagName:</label>
+ <br>
+<input class="insty" type="text" id="tagInput" placeholder="div">
+</div>
+
+<div class="flo">
+<label class="color"  >className:</label>
+<br>
+<input  class="insty" type="text" id="classInput" placeholder="content">
+</div>
+<div class="flo">
+<label class="color" >Id:</label>
+<br>
+<input class="insty" type="text" id="idInput" placeholder="result">
+</div>
+<div class="flo">
+<label class="color" >Name:</label>
+<br>
+<input class="insty" type="text" id="nameInput" placeholder="choose">
+</div>
+
+<!-- <button class="btn" onclick="showResult()">Show Result</button> -->
+
+<button class="btn" id="showBtn">Show Result</button>
+<br><br>
+<div class="outdiv">
+<label class="out"> Output </label>
+<br>
+<input type="text" id="output" style="width:790px" readonly>
+</div>
+
+<hr>
+<!-- ================================================== -->
+    <h2>Student Table</h2>
+
+    <input type="text" id="name" placeholder="Enter Student Name">
+    <div id="nameError" class="error"></div>
+
+    <input type="number" id="age" placeholder="Enter Student Age">
+    <div id="ageError" class="error"></div>
+
+    <button id="addBtn">Add Student</button>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+    <script src="script.js"></script>
+</body>
+</html>
